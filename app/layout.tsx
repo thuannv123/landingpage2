@@ -13,7 +13,7 @@ const beVietnam = Be_Vietnam_Pro({
 // TODO: set NEXT_PUBLIC_SITE_URL to the production domain before publishing.
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
-const title = "Khoá học Video AI, TVC AI, Phim AI | VTV Nam Bộ · VSCN";
+const title = "Khoá học Video AI, TVC AI, Phim AI | VTV Nam Bộ";
 const description =
   "Ba khoá thực hành Video AI, TVC AI, Phim AI do VTV Nam Bộ tổ chức. Học tại studio với đạo diễn, biên tập viên hình ảnh và chuyên gia sản xuất AI; kết thúc bằng sản phẩm thật của chính bạn. Nhận Giấy chứng nhận do VTV Nam Bộ cấp.";
 
@@ -27,7 +27,6 @@ export const metadata: Metadata = {
     "học làm phim AI",
     "sản xuất video bằng AI",
     "học AI TP.HCM",
-    "VSCN",
     "VTV Nam Bộ",
   ],
   alternates: { canonical: "/" },

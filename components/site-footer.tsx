@@ -14,9 +14,7 @@ export function SiteFooter() {
             <dl className="mt-5 max-w-sm space-y-2 text-[0.9375rem]">
               <div>
                 <dt className="text-[0.75rem] uppercase tracking-[0.1em] text-white/55">Đơn vị tổ chức</dt>
-                <dd className="text-white/90">
-                  {organizer.fullName} · {organizer.network}
-                </dd>
+                <dd className="text-white/90">{organizer.fullName}</dd>
               </div>
               <div>
                 <dt className="text-[0.75rem] uppercase tracking-[0.1em] text-white/55">Đơn vị phối hợp chuyên môn</dt>

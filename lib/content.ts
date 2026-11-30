@@ -10,15 +10,14 @@
 export const site = {
   name: "Khoá học Video AI · TVC AI · Phim AI",
   shortName: "Khoá học AI",
-  headerLabel: ["Khoá học AI", "VTV Nam Bộ · VSCN"],
-  venue: "Studio VSCN",
+  headerLabel: ["Khoá học AI", "VTV Nam Bộ"],
+  venue: "VTV Nam Bộ",
   location: "232/14 Võ Thị Sáu, phường Xuân Hòa, TP.HCM",
 } as const;
 
 export const organizer = {
   name: "VTV Nam Bộ",
   fullName: "Trung tâm Truyền hình Việt Nam khu vực Nam Bộ (VTV Nam Bộ)",
-  network: "VSCN – VTV South Creators Network",
   partners: "NetViet · Hoà Bình Film", // ⚑
   /** Header logo lockup: VTV Nam Bộ | VSCN (brief S01). */
   logos: [
@@ -29,7 +28,7 @@ export const organizer = {
 
 export const contact = {
   hotline: { label: "079 611 2301", href: "tel:+84796112301" },
-  facebook: { label: "VSCN Học cùng VTV9", href: "https://www.facebook.com/hoccungvtv9" }, // ⚑
+  facebook: { label: "Học cùng VTV9", href: "https://www.facebook.com/hoccungvtv9" }, // ⚑
 } as const;
 
 /** Google Form — opened in a new tab from the registration section. */
