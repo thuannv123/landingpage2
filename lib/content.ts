@@ -51,11 +51,11 @@ export const HERO_VIDEO = {
   url: "https://www.youtube.com/watch?v=Kozmst9h3kU",
 };
 
-/** Instructors-section video — YouTube "TVC AI MeizanGoldmusic", supplied by client 2026-11-30. */
+/** Instructors-section video — YouTube "TVC AI - xe điện GX30", requested by client 2026-11-30. */
 export const EXPERTS_VIDEO = {
-  id: "H7QxTsEX-OI",
-  title: "TVC AI MeizanGoldmusic",
-  url: "https://www.youtube.com/watch?v=H7QxTsEX-OI",
+  id: "gzQUzmNbKOg",
+  title: "TVC AI - xe điện GX30",
+  url: "https://www.youtube.com/watch?v=gzQUzmNbKOg",
 };
 
 export const navLinks = [
