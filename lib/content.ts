@@ -44,6 +44,13 @@ export const REGISTER_ANCHOR = "#dang-ky";
 export const FORM_EMBED_ENABLED = false;
 export const CTA_LABEL = "Giữ ưu đãi 10%";
 
+/** Hero video — YouTube "TVC NETVIET TV", supplied by client 2026-11-30. Autoplays muted (browser rule). */
+export const HERO_VIDEO = {
+  id: "RrxPRj9aOsM",
+  title: "TVC NETVIET TV",
+  url: "https://www.youtube.com/watch?v=RrxPRj9aOsM",
+};
+
 export const navLinks = [
   { href: "#khoa-hoc", label: "Khoá học" },
   { href: "#vi-sao", label: "Vì sao chọn" },

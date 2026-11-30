@@ -1,6 +1,5 @@
-import Image from "next/image";
 import { BadgePercent, Clapperboard, Film, Sparkles } from "lucide-react";
-import { CTA_LABEL, REGISTER_ANCHOR, courses, hero } from "@/lib/content";
+import { CTA_LABEL, HERO_VIDEO, REGISTER_ANCHOR, courses, hero } from "@/lib/content";
 import { BrandRibbon, ButtonLink, Container, Eyebrow } from "./ui";
 
 const courseIcons = [Sparkles, Clapperboard, Film];
@@ -42,25 +41,20 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Visual — real class photo + the three courses at a glance */}
-          <div className="relative mx-auto w-full max-w-[560px] lg:max-w-none">
-            <div className="relative overflow-hidden rounded-panel border border-white/10 bg-secondary shadow-[0_40px_100px_-30px_rgb(0_0_0/0.7)]">
-              <Image
-                src="/images/course/lop-hoc-vtv-nam-bo.jpg"
-                alt="Học viên và ban tổ chức tại một lớp học của VTV Nam Bộ"
-                width={1184}
-                height={1035}
-                priority
-                sizes="(min-width: 1024px) 560px, 100vw"
-                className="aspect-[4/3] h-auto w-full object-cover object-[50%_60%]"
+          {/* Visual — showreel video + the three courses at a glance */}
+          <div className="relative mx-auto w-full max-w-[600px] lg:max-w-none">
+            <div className="relative overflow-hidden rounded-panel border border-white/10 bg-black shadow-[0_40px_100px_-30px_rgb(0_0_0/0.7)]">
+              {/* Muted + playsinline so browsers allow autoplay; loop needs playlist=<id>. Sound via the player's own controls. */}
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${HERO_VIDEO.id}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${HERO_VIDEO.id}&rel=0&modestbranding=1`}
+                title={HERO_VIDEO.title}
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+                className="block aspect-video w-full border-0"
               />
-              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-secondary-strong/80 via-transparent to-transparent" />
-              <span className="absolute left-5 top-5 rounded-md bg-black/45 px-2.5 py-1 text-[0.6875rem] font-semibold uppercase tracking-wider backdrop-blur">
-                Lớp học tại VTV Nam Bộ
-              </span>
             </div>
 
-            <ul className="relative mx-3 -mt-12 grid gap-2 rounded-card border border-line bg-white p-4 text-ink shadow-[0_24px_60px_-20px_rgb(6_18_43/0.55)] sm:mx-6 lg:-mt-16">
+            <ul className="mt-4 grid gap-2 rounded-card border border-line bg-white p-4 text-ink shadow-[0_24px_60px_-20px_rgb(6_18_43/0.55)]">
               <li className="flex items-center justify-between px-1 pb-1">
                 <span className="text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-muted">3 khoá học</span>
                 <BrandRibbon />

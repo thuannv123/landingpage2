@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Bot, Clapperboard, Film, Megaphone, Palette, Tv } from "lucide-react";
 import { experts } from "@/lib/content";
 import { Container, SectionHeading } from "./ui";
@@ -8,7 +9,20 @@ export function Experts() {
   return (
     <section id="giang-vien" aria-labelledby="experts-title" className="bg-surface-alt py-20 lg:py-28">
       <Container>
-        <SectionHeading id="experts-title" eyebrow="Giảng viên" title={experts.title} />
+        <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
+          <SectionHeading id="experts-title" eyebrow="Giảng viên" title={experts.title} />
+          <figure data-reveal>
+            <Image
+              src="/images/course/workshop-creator-connect.jpg"
+              alt="Diễn giả chia sẻ tại workshop Creator Connect do VTV Nam Bộ, V-HUB và KOC Việt tổ chức"
+              width={1484}
+              height={1060}
+              sizes="(min-width: 1024px) 560px, 100vw"
+              className="aspect-[16/10] h-auto w-full rounded-panel object-cover"
+            />
+            <figcaption className="mt-3 text-[0.8125rem] text-muted">Workshop Creator Connect tại VTV Nam Bộ</figcaption>
+          </figure>
+        </div>
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {experts.groups.map((g, i) => {

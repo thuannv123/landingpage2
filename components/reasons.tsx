@@ -7,17 +7,26 @@ export function Reasons() {
     <section id="vi-sao" aria-labelledby="reasons-title" className="relative isolate overflow-hidden bg-secondary-strong py-20 text-white lg:py-28">
       <div aria-hidden className="absolute -left-40 top-1/3 -z-10 size-[520px] rounded-full bg-primary/20 blur-[120px]" />
       <Container>
-        <div className="grid items-end gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
           <SectionHeading id="reasons-title" tone="dark" eyebrow="Vì sao nên học AI ở VTV Nam Bộ?" title={reasons.title} lead={reasons.lead} />
-          <figure data-reveal className="overflow-hidden rounded-panel ring-1 ring-white/10">
+          <figure data-reveal className="grid grid-cols-2 gap-3">
             <Image
-              src="/images/course/podcast-micro.jpg"
-              alt="Không gian thu âm, ghi hình trong studio"
-              width={1154}
-              height={461}
-              sizes="(min-width: 1024px) 460px, 100vw"
-              className="aspect-[16/9] h-auto w-full object-cover"
+              src="/images/course/phong-hoc-1.jpg"
+              alt="Phòng học tại VTV Nam Bộ, bàn ghế xếp hàng hướng về logo VTV Nam Bộ"
+              width={810}
+              height={1080}
+              sizes="(min-width: 1024px) 240px, 50vw"
+              className="aspect-[3/4] h-auto w-full rounded-card object-cover ring-1 ring-white/10"
             />
+            <Image
+              src="/images/course/phong-hoc-2.jpg"
+              alt="Phòng học rộng với trần trang trí tam giác xanh và cửa sổ lớn"
+              width={1086}
+              height={1448}
+              sizes="(min-width: 1024px) 240px, 50vw"
+              className="mt-8 aspect-[3/4] h-auto w-full rounded-card object-cover ring-1 ring-white/10"
+            />
+            <figcaption className="col-span-2 text-[0.8125rem] text-white/60">Phòng học tại VTV Nam Bộ, 232/14 Võ Thị Sáu, TP.HCM</figcaption>
           </figure>
         </div>
 
