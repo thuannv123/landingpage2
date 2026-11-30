@@ -43,10 +43,10 @@ export const REGISTRATION_FORM_URL = `https://docs.google.com/forms/d/e/${FORM_I
 export const REGISTRATION_EMBED_URL = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform?embedded=true`;
 export const REGISTER_ANCHOR = "#dang-ky";
 /**
- * The form is public (embed returns 200), so it is shown directly on the page.
- * Set to false if the form is ever restricted to signed-in Google users — the section then shows a button instead.
+ * Client preference (2026-11-30): show a button that opens the Google Form in a new tab, like Landing-Page.
+ * Set to true to embed the form on the page instead.
  */
-export const FORM_EMBED_ENABLED = true;
+export const FORM_EMBED_ENABLED = false;
 export const CTA_LABEL = "Đăng ký nhận lịch lớp gần nhất";
 
 export const KOC_VIET_URL = "https://kocviet.com/";
