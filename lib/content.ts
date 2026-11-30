@@ -44,11 +44,11 @@ export const REGISTER_ANCHOR = "#dang-ky";
 export const FORM_EMBED_ENABLED = false;
 export const CTA_LABEL = "Giữ ưu đãi 10%";
 
-/** Hero video — YouTube "TVC NETVIET TV", supplied by client 2026-11-30. Autoplays muted (browser rule). */
+/** Hero video — YouTube "TVC AI DiorLS", supplied by client 2026-11-30. Autoplays muted (browser rule). */
 export const HERO_VIDEO = {
-  id: "RrxPRj9aOsM",
-  title: "TVC NETVIET TV",
-  url: "https://www.youtube.com/watch?v=RrxPRj9aOsM",
+  id: "Kozmst9h3kU",
+  title: "TVC AI DiorLS",
+  url: "https://www.youtube.com/watch?v=Kozmst9h3kU",
 };
 
 export const navLinks = [
