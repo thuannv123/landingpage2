@@ -1,6 +1,5 @@
-import Image from "next/image";
 import { Bot, Clapperboard, Film, Megaphone, Palette, Tv } from "lucide-react";
-import { experts } from "@/lib/content";
+import { EXPERTS_VIDEO, experts } from "@/lib/content";
 import { Container, SectionHeading } from "./ui";
 
 const icons = [Tv, Megaphone, Film, Palette, Bot, Clapperboard];
@@ -12,15 +11,18 @@ export function Experts() {
         <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
           <SectionHeading id="experts-title" eyebrow="Giảng viên" title={experts.title} />
           <figure data-reveal>
-            <Image
-              src="/images/course/tvc-ai-diorls.jpg"
-              alt="Khung hình TVC AI: người mẫu tạo bằng AI cầm thỏi son đỏ trong studio đèn neon"
-              width={1280}
-              height={720}
-              sizes="(min-width: 1024px) 560px, 100vw"
-              className="aspect-video h-auto w-full rounded-panel object-cover"
-            />
-            <figcaption className="mt-3 text-[0.8125rem] text-muted">Khung hình TVC AI DiorLS do NetViet sản xuất bằng AI</figcaption>
+            <div className="overflow-hidden rounded-panel bg-black shadow-[0_30px_60px_-30px_rgb(6_18_43/0.5)]">
+              {/* Lazy so it only loads (and starts, muted) when scrolled near; sound via the player's own controls. */}
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${EXPERTS_VIDEO.id}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${EXPERTS_VIDEO.id}&rel=0&modestbranding=1`}
+                title={EXPERTS_VIDEO.title}
+                loading="lazy"
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+                className="block aspect-video w-full border-0"
+              />
+            </div>
+            <figcaption className="mt-3 text-[0.8125rem] text-muted">{EXPERTS_VIDEO.title} do NetViet sản xuất</figcaption>
           </figure>
         </div>
 

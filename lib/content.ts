@@ -51,6 +51,13 @@ export const HERO_VIDEO = {
   url: "https://www.youtube.com/watch?v=Kozmst9h3kU",
 };
 
+/** Instructors-section video — YouTube "TVC AI MeizanGoldmusic", supplied by client 2026-11-30. */
+export const EXPERTS_VIDEO = {
+  id: "H7QxTsEX-OI",
+  title: "TVC AI MeizanGoldmusic",
+  url: "https://www.youtube.com/watch?v=H7QxTsEX-OI",
+};
+
 export const navLinks = [
   { href: "#khoa-hoc", label: "Khoá học" },
   { href: "#vi-sao", label: "Vì sao chọn" },
