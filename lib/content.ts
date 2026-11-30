@@ -64,6 +64,7 @@ export const navLinks = [
   { href: "#quyen-loi", label: "Quyền lợi" },
   { href: "#lo-trinh", label: "Lộ trình" },
   { href: "#giang-vien", label: "Giảng viên" },
+  { href: "#san-pham", label: "Sản phẩm" },
   { href: "#hoi-dap", label: "Hỏi đáp" },
 ] as const;
 
@@ -216,6 +217,24 @@ export const experts = {
     { group: "Hậu kỳ", who: "Colorist (DI), VFX/compositing artist, chuyên gia âm thanh điện ảnh", courses: "TVC AI, Phim AI" },
     { group: "Sản xuất AI", who: "Chuyên gia AI production thực chiến từ NetViet, Hoà Bình Film", courses: "Cả 3 khoá" },
     { group: "Khách mời", who: "Nhà sáng tạo đang kiếm tiền từ video AI; nhãn hàng, agency", courses: "Video AI, TVC AI" },
+  ],
+} as const;
+
+/* S08 · Work samples ------------------------------------------------- */
+/* From the TV Netviet YouTube playlist the client shared (2026-11-30). Thumbnails are saved in
+   /public/images/products/<id>.jpg. Credited to NetViet (đơn vị phối hợp chuyên môn) — change the
+   credit only once it is confirmed which pieces were made by students. */
+
+export const showcase = {
+  title: "Xem trước những gì bạn sẽ làm được",
+  credit: "Sản phẩm AI do đội ngũ NetViet, đơn vị phối hợp chuyên môn của khoá học, thực hiện.",
+  items: [
+    { id: "UeRUOYObVyg", title: "Video AI NOVERA", kind: "Video AI" },
+    { id: "O-9da0t0dt4", title: "TVC AI HEINEKEN", kind: "TVC AI" },
+    { id: "8lLY6duDcI8", title: "TVC AI Coca-Cola", kind: "TVC AI" },
+    { id: "KYQOVrtDyNU", title: "TVC AI Comfort", kind: "TVC AI" },
+    { id: "fMFuWRbAHr8", title: "TVC AI Alpha Express Logistics", kind: "TVC AI" },
+    { id: "T8N_qNtwZlg", title: "TVC AI Dự án BĐS LARISTA", kind: "TVC AI" },
   ],
 } as const;
 
