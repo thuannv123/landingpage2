@@ -221,22 +221,32 @@ export const experts = {
 } as const;
 
 /* S08 · Work samples ------------------------------------------------- */
-/* From the TV Netviet YouTube playlist the client shared (2026-11-30). Thumbnails are saved in
-   /public/images/products/<id>.jpg. Credited to NetViet (đơn vị phối hợp chuyên môn) — change the
-   credit only once it is confirmed which pieces were made by students. */
+/* Videos are YouTube IDs; thumbnails live in /public/images/products/<id>.jpg.
+   `by`: "student" → label "Sản phẩm học viên"; "instructor" → "Sản phẩm giảng viên"
+   (NetViet's AI production team teaches all 3 courses, per the brief). */
 
-export const showcase = {
+export type ShowcaseGroup = "clip" | "tvc" | "film";
+
+export const showcaseGroups: { id: ShowcaseGroup; label: string }[] = [
+  { id: "clip", label: "Clip bán hàng" },
+  { id: "tvc", label: "TVC" },
+  { id: "film", label: "Phim ngắn AI" },
+];
+
+export const showcase: {
+  title: string;
+  items: { id: string; title: string; group: ShowcaseGroup; by: "student" | "instructor" }[];
+} = {
   title: "Xem trước những gì bạn sẽ làm được",
-  credit: "Sản phẩm AI do đội ngũ NetViet, đơn vị phối hợp chuyên môn của khoá học, thực hiện.",
   items: [
-    { id: "UeRUOYObVyg", title: "Video AI NOVERA", kind: "Video AI" },
-    { id: "O-9da0t0dt4", title: "TVC AI HEINEKEN", kind: "TVC AI" },
-    { id: "8lLY6duDcI8", title: "TVC AI Coca-Cola", kind: "TVC AI" },
-    { id: "KYQOVrtDyNU", title: "TVC AI Comfort", kind: "TVC AI" },
-    { id: "fMFuWRbAHr8", title: "TVC AI Alpha Express Logistics", kind: "TVC AI" },
-    { id: "T8N_qNtwZlg", title: "TVC AI Dự án BĐS LARISTA", kind: "TVC AI" },
+    { id: "UeRUOYObVyg", title: "Video AI NOVERA", group: "clip", by: "instructor" },
+    { id: "O-9da0t0dt4", title: "TVC AI HEINEKEN", group: "tvc", by: "instructor" },
+    { id: "8lLY6duDcI8", title: "TVC AI Coca-Cola", group: "tvc", by: "instructor" },
+    { id: "KYQOVrtDyNU", title: "TVC AI Comfort", group: "tvc", by: "instructor" },
+    { id: "fMFuWRbAHr8", title: "TVC AI Alpha Express Logistics", group: "tvc", by: "instructor" },
+    { id: "T8N_qNtwZlg", title: "TVC AI Dự án BĐS LARISTA", group: "tvc", by: "instructor" },
   ],
-} as const;
+};
 
 /* S09 · Certificate ---------------------------------------------------- */
 
