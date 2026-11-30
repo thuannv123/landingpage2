@@ -13,14 +13,14 @@ export function Experts() {
           <SectionHeading id="experts-title" eyebrow="Giảng viên" title={experts.title} />
           <figure data-reveal>
             <Image
-              src="/images/course/workshop-creator-connect.jpg"
-              alt="Diễn giả chia sẻ tại workshop Creator Connect do VTV Nam Bộ, V-HUB và KOC Việt tổ chức"
-              width={1484}
-              height={1060}
+              src="/images/course/tvc-ai-diorls.jpg"
+              alt="Khung hình TVC AI: người mẫu tạo bằng AI cầm thỏi son đỏ trong studio đèn neon"
+              width={1280}
+              height={720}
               sizes="(min-width: 1024px) 560px, 100vw"
-              className="aspect-[16/10] h-auto w-full rounded-panel object-cover"
+              className="aspect-video h-auto w-full rounded-panel object-cover"
             />
-            <figcaption className="mt-3 text-[0.8125rem] text-muted">Workshop Creator Connect tại VTV Nam Bộ</figcaption>
+            <figcaption className="mt-3 text-[0.8125rem] text-muted">Khung hình TVC AI DiorLS do NetViet sản xuất bằng AI</figcaption>
           </figure>
         </div>
 
