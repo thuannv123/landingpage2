@@ -38,15 +38,15 @@ export const contact = {
 } as const;
 
 /** Google Form — embedded on the page in the registration section. */
-export const REGISTRATION_FORM_URL = "https://forms.gle/BcQy95YyuaC5AGeJ9";
-export const REGISTRATION_EMBED_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSc8HzqOGuZaE44rs7XI5xjlmGmYN0og3DNgNgBPyUtW8Ap7Xg/viewform?embedded=true";
+const FORM_ID = "1FAIpQLSevy1dkmk0VnrqF7s8mSRHvFAFY_2XFLmtOdCYnUzyxHAOE8Q"; // supplied by client 2026-11-30
+export const REGISTRATION_FORM_URL = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform`;
+export const REGISTRATION_EMBED_URL = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform?embedded=true`;
 export const REGISTER_ANCHOR = "#dang-ky";
 /**
- * The form currently requires a Google sign-in (embed returns 401), so it is opened in a new tab.
- * Set to true once the form owner turns off "Restrict to users in organisation" / "Limit to 1 response".
+ * The form is public (embed returns 200), so it is shown directly on the page.
+ * Set to false if the form is ever restricted to signed-in Google users — the section then shows a button instead.
  */
-export const FORM_EMBED_ENABLED = false;
+export const FORM_EMBED_ENABLED = true;
 export const CTA_LABEL = "Đăng ký nhận lịch lớp gần nhất";
 
 export const KOC_VIET_URL = "https://kocviet.com/";
