@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Phone } from "lucide-react";
-import { CTA_LABEL, REGISTER_ANCHOR, contact, course } from "@/lib/content";
+import { CTA_LABEL, REGISTER_ANCHOR, contact } from "@/lib/content";
 import { cn } from "./ui";
 
 /** Sticky registration bar on small screens. Hidden over the hero and the registration form. */
@@ -56,7 +56,7 @@ export function MobileCta() {
           className="flex min-h-12 flex-1 flex-col items-center justify-center rounded-btn bg-primary-strong px-4 text-white"
         >
           <span className="text-[0.9375rem] font-semibold leading-tight">{CTA_LABEL}</span>
-          <span className="text-[0.75rem] leading-tight text-white/80">{course.intake} · Học phí 7.000.000đ</span>
+          <span className="text-[0.75rem] leading-tight text-white/80">Video AI · TVC AI · Phim AI</span>
         </a>
       </div>
     </div>

@@ -1,9 +1,10 @@
-# Landing Page 2
+# Landing Page 2 — Khoá học Video AI · TVC AI · Phim AI
 
-Landing page cho một khoá học mới, dựng từ cùng giao diện với trang
+Landing page cho 3 khoá sản xuất nội dung AI của VTV Nam Bộ (VSCN), dựng từ cùng giao diện với trang
 "Lớp Bồi dưỡng Nghiệp vụ Livestream" (dự án `Landing-Page`).
 
-> Nội dung hiện tại vẫn là của khoá Livestream, dùng làm khung. Sẽ được thay khi có nội dung khoá học mới.
+Nội dung theo Google Doc "LandingPage_KhoaHoc_VideoAI_TVCAI_FilmAI_VTVNamBo". Các mục đánh dấu `// ⚑`
+trong `lib/content.ts` đang chờ xác nhận.
 
 ## Chạy thử
 

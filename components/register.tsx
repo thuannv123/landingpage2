@@ -1,5 +1,5 @@
-import { CalendarDays, ClipboardList, ExternalLink, MapPin, Phone, Tag } from "lucide-react";
-import { FORM_EMBED_ENABLED, REGISTRATION_EMBED_URL, REGISTRATION_FORM_URL, contact, course, register } from "@/lib/content";
+import { BadgePercent, ClipboardList, ExternalLink, GraduationCap, MapPin, Phone } from "lucide-react";
+import { FORM_EMBED_ENABLED, REGISTRATION_EMBED_URL, REGISTRATION_FORM_URL, contact, courses, register, site } from "@/lib/content";
 import { FacebookIcon } from "./icons";
 import { Container, Eyebrow } from "./ui";
 
@@ -15,7 +15,7 @@ export function Register() {
       <Container>
         <div className="grid items-start gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           {/* Summary */}
-          <div data-reveal className="lg:sticky lg:top-[calc(var(--header-h)+2rem)]">
+          <div data-reveal className="lg:sticky lg:top-[calc(var(--top-h)+2rem)]">
             <Eyebrow tone="dark">Đăng ký</Eyebrow>
             <h2 id="register-title" className="mt-4 text-[clamp(1.75rem,1.2rem+2.3vw,2.75rem)] font-bold">
               {register.title}
@@ -24,9 +24,9 @@ export function Register() {
 
             <dl className="mt-8 space-y-4 border-t border-white/10 pt-8">
               {[
-                { icon: CalendarDays, label: "Khai giảng", value: `${course.intake}. Lịch lớp gần nhất gửi khi đăng ký` },
-                { icon: Tag, label: "Học phí", value: course.tuition },
-                { icon: MapPin, label: "Địa điểm học", value: `${course.venue}, ${course.location}` },
+                { icon: GraduationCap, label: "Khoá học", value: courses.items.map((c) => `${c.name} (${c.duration})`).join(" · ") },
+                { icon: BadgePercent, label: "Ưu đãi", value: "Giảm 10% học phí khi đăng ký trong hôm nay" },
+                { icon: MapPin, label: "Địa điểm học", value: `${site.venue}, ${site.location}` },
               ].map(({ icon: Icon, label, value }) => (
                 <div key={label} className="flex gap-4">
                   <Icon aria-hidden className="mt-0.5 size-5 shrink-0 text-primary-on-dark" />
@@ -55,7 +55,7 @@ export function Register() {
                   className="inline-flex min-h-11 items-center gap-2 rounded-btn border border-white/30 px-4 text-[0.9375rem] font-semibold transition-colors hover:border-white"
                 >
                   <FacebookIcon className="size-4" />
-                  Fanpage: {contact.facebook.label}
+                  {contact.facebook.label}
                 </a>
               </div>
             </div>
@@ -66,7 +66,7 @@ export function Register() {
           <div data-reveal className="overflow-hidden rounded-panel bg-white text-ink shadow-[0_40px_80px_-30px_rgb(0_0_0/0.6)]">
             <iframe
               src={REGISTRATION_EMBED_URL}
-              title="Form đăng ký Lớp Bồi dưỡng Nghiệp vụ Livestream"
+              title="Form đăng ký khoá học AI — VTV Nam Bộ"
               loading="lazy"
               className="block h-[1100px] w-full border-0"
             >
@@ -90,9 +90,10 @@ export function Register() {
               <span className="inline-flex size-14 items-center justify-center rounded-2xl bg-primary-container text-primary-strong">
                 <ClipboardList aria-hidden className="size-7" />
               </span>
-              <h3 className="mt-6 text-2xl font-bold">Form đăng ký</h3>
+              <h3 className="mt-6 text-2xl font-bold">Chọn khoá và để lại thông tin</h3>
               <p className="mt-2 text-muted">
-                Điền họ tên, số điện thoại/Zalo và nhu cầu học. Đội ngũ tư vấn sẽ liên hệ trong 2 giờ.
+                Chọn Video AI, TVC AI hoặc Phim AI (hoặc chọn &quot;cần tư vấn&quot;), điền họ tên và số điện thoại/Zalo. Tư
+                vấn viên gửi học phí, lịch khai giảng và mã ưu đãi cho bạn.
               </p>
               <a
                 href={REGISTRATION_FORM_URL}
@@ -100,10 +101,12 @@ export function Register() {
                 rel="noopener"
                 className="mt-8 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-btn bg-primary-strong px-6 py-4 text-lg font-semibold text-white shadow-[0_10px_30px_-10px_rgb(200_18_31/0.55)] transition-colors hover:bg-primary-deep"
               >
-                Gửi đăng ký
+                {register.button}
                 <ExternalLink aria-hidden className="size-5" />
               </a>
-              <p className="mt-3 text-center text-[0.8125rem] text-muted">Form mở trong tab mới (Google Forms).</p>
+              <p className="mt-3 text-center text-[0.8125rem] text-muted">
+                {register.privacy} Form mở trong tab mới (Google Forms).
+              </p>
             </div>
           )}
         </div>

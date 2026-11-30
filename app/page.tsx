@@ -1,36 +1,36 @@
-import { Alumni } from "@/components/alumni";
-import { Audience } from "@/components/audience";
 import { Benefits } from "@/components/benefits";
 import { Certificate } from "@/components/certificate";
-import { Ecosystem } from "@/components/ecosystem";
+import { Courses } from "@/components/courses";
 import { Experts } from "@/components/experts";
 import { Faq } from "@/components/faq";
 import { Hero } from "@/components/hero";
-import { Legal } from "@/components/legal";
 import { MobileCta } from "@/components/mobile-cta";
-import { Pricing } from "@/components/pricing";
+import { Offer } from "@/components/offer";
+import { Reasons } from "@/components/reasons";
 import { Register } from "@/components/register";
 import { Reveal } from "@/components/reveal";
+import { Roadmap } from "@/components/roadmap";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { Studio } from "@/components/studio";
 
-/** Section order follows the client brief (S01–S15). */
+/**
+ * Section order follows the client brief (S01–S15).
+ * S08 (student/instructor work samples) is waiting for real videos and is not shown yet.
+ * S14 (thank-you page) is handled by the Google Form's confirmation message.
+ */
 export default function Home() {
   return (
     <>
       <SiteHeader />
       <main id="noi-dung">
         <Hero />
+        <Courses />
+        <Reasons />
         <Benefits />
-        <Alumni />
-        <Legal />
-        <Ecosystem />
-        <Studio />
+        <Roadmap />
         <Experts />
         <Certificate />
-        <Audience />
-        <Pricing />
+        <Offer />
         <Faq />
         <Register />
       </main>

@@ -7,7 +7,7 @@ export function Faq() {
     <section id="hoi-dap" aria-labelledby="faq-title" className="bg-white py-20 lg:py-28">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
-          <div className="lg:sticky lg:top-[calc(var(--header-h)+2rem)] lg:self-start">
+          <div className="lg:sticky lg:top-[calc(var(--top-h)+2rem)] lg:self-start">
             <SectionHeading id="faq-title" eyebrow="Hỏi đáp" title="Câu hỏi thường gặp" />
             <p data-reveal className="mt-4 text-muted">
               Chưa thấy câu trả lời bạn cần? Gọi{" "}

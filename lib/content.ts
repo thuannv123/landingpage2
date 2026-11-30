@@ -1,43 +1,38 @@
 /**
  * Single source of truth for all landing page copy.
  *
- * Source: Google Doc "LandingPage_BoiDuong_NghiepVu_Livestream_VTVNamBo" (client brief, 2026-11-23).
+ * Source: Google Doc "LandingPage_KhoaHoc_VideoAI_TVCAI_FilmAI_VTVNamBo" (client brief, 2026-11-30).
+ * Hotline and address are kept from the livestream page, as the client asked.
  * Items the brief marks with ⚑ are still awaiting confirmation — they are tagged `// ⚑` below.
- * Items the brief explicitly says are unsourced (e.g. Sam, Liêu Hà Trinh as alumni) are left out.
+ * Brief items that are only placeholders (e.g. "[Cấu hình máy tối thiểu ⚑]") are left out until filled in.
  */
 
-export const course = {
-  name: "Lớp Bồi dưỡng Nghiệp vụ Livestream",
-  headline: "Lớp Bồi dưỡng Nghiệp vụ Livestream TMĐT",
-  duration: "5 ngày · 8 buổi học và thực hành",
-  venue: "Toà nhà VTV Nam Bộ", // ⚑
-  location: "232/14 Võ Thị Sáu, phường Xuân Hòa, TP.HCM", // ⚑
-  intake: "Định kỳ 02 lớp/tháng",
-  tuition: "7.000.000 đồng/học viên",
-  tuitionValue: 7000000,
-  minAge: 15, // ⚑
+export const site = {
+  name: "Khoá học Video AI · TVC AI · Phim AI",
+  shortName: "Khoá học AI",
+  headerLabel: ["Khoá học AI", "VTV Nam Bộ · VSCN"],
+  venue: "Studio VSCN",
+  location: "232/14 Võ Thị Sáu, phường Xuân Hòa, TP.HCM",
 } as const;
 
 export const organizer = {
   name: "VTV Nam Bộ",
   fullName: "Trung tâm Truyền hình Việt Nam khu vực Nam Bộ (VTV Nam Bộ)",
-  partner: "V-HUB", // ⚑
-  /** Logo lockup requested by client 2026-11-23: VTV Nam Bộ on top, VSCN + V-HUB side by side below. */
-  lockup: {
-    top: { name: "VTV Nam Bộ", logo: "/images/brand/vtvnambo-logo.png", width: 397, height: 98 },
-    bottom: [
-      { name: "VSCN — VTV South Creator Network", logo: "/images/brand/vscn-logo.png", width: 600, height: 374 },
-      { name: "V-HUB", logo: "/images/brand/vhub-logo.png", width: 596, height: 220 },
-    ],
-  },
+  network: "VSCN – VTV South Creators Network",
+  partners: "NetViet · Hoà Bình Film", // ⚑
+  /** Header logo lockup: VTV Nam Bộ | VSCN (brief S01). */
+  logos: [
+    { name: "VTV Nam Bộ", logo: "/images/brand/vtvnambo-logo.png", width: 397, height: 98 },
+    { name: "VSCN — VTV South Creators Network", logo: "/images/brand/vscn-logo.png", width: 600, height: 374 },
+  ],
 } as const;
 
 export const contact = {
   hotline: { label: "079 611 2301", href: "tel:+84796112301" },
-  facebook: { label: "hoccungvtv9", href: "https://www.facebook.com/hoccungvtv9" }, // ⚑
+  facebook: { label: "VSCN Học cùng VTV9", href: "https://www.facebook.com/hoccungvtv9" }, // ⚑
 } as const;
 
-/** Google Form — embedded on the page in the registration section. */
+/** Google Form — opened in a new tab from the registration section. */
 const FORM_ID = "1FAIpQLSevy1dkmk0VnrqF7s8mSRHvFAFY_2XFLmtOdCYnUzyxHAOE8Q"; // supplied by client 2026-11-30
 export const REGISTRATION_FORM_URL = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform`;
 export const REGISTRATION_EMBED_URL = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform?embedded=true`;
@@ -47,235 +42,222 @@ export const REGISTER_ANCHOR = "#dang-ky";
  * Set to true to embed the form on the page instead.
  */
 export const FORM_EMBED_ENABLED = false;
-export const CTA_LABEL = "Đăng ký nhận lịch lớp gần nhất";
-
-export const KOC_VIET_URL = "https://kocviet.com/";
-
-/** Hero video — Facebook reel supplied by client 2026-11-23 (must stay public for the embed to play). */
-export const HERO_VIDEO = {
-  url: "https://www.facebook.com/reel/2492511424576591/",
-};
+export const CTA_LABEL = "Giữ ưu đãi 10%";
 
 export const navLinks = [
-  { href: "#loi-ich", label: "Quyền lợi" },
-  { href: "#hoc-vien", label: "Nghệ sĩ" },
-  { href: "#phap-ly", label: "Luật mới" },
-  { href: "#co-so-vat-chat", label: "Cơ sở vật chất" },
-  { href: "#hoc-phi", label: "Học phí" },
+  { href: "#khoa-hoc", label: "Khoá học" },
+  { href: "#vi-sao", label: "Vì sao chọn" },
+  { href: "#quyen-loi", label: "Quyền lợi" },
+  { href: "#lo-trinh", label: "Lộ trình" },
+  { href: "#giang-vien", label: "Giảng viên" },
   { href: "#hoi-dap", label: "Hỏi đáp" },
 ] as const;
 
-/* S01 · Hero ---------------------------------------------------------- */
+/* S02 · Offer ---------------------------------------------------------- */
+
+export const offer = {
+  bar: "Ưu đãi 10% học phí tất cả khoá AI",
+  // Countdown runs to 24:00 (Vietnam time) and restarts each day — brief S02.
+  title: "Giảm 10% học phí cho cả 3 khoá. Ưu đãi kết thúc sau 24h00 hôm nay",
+  points: [
+    "Áp dụng cho Video AI, TVC AI, Phim AI",
+    "Điều kiện: đăng ký trước 24h và hoàn tất học phí trong 10 ngày kể từ khi nhận mã", // ⚑ 10 ngày
+    "Học phí từng khoá và mức giảm cụ thể được tư vấn viên gửi ngay sau khi bạn đăng ký",
+  ],
+  note: "Ưu đãi không áp dụng đồng thời với chương trình khác.", // ⚑
+  cta: "Giữ ưu đãi 10% ngay",
+} as const;
+
+/* S01 · Hero ----------------------------------------------------------- */
 
 export const hero = {
-  eyebrow: "Chương trình đào tạo thực chiến · VTV Nam Bộ",
-  sub: "5 ngày học và thực hành ngay tại VTV Nam Bộ. Nắm vững luật trước khi lên sóng, làm chủ một phiên live từ kịch bản đến thiết bị, nhận Giấy chứng nhận do VTV Nam Bộ cấp và bước vào các phiên livestream thật cùng nhãn hàng trong hệ sinh thái thương mại điện tử của VTV Nam Bộ.",
-  // Sam confirmed by client 2026-11-23 (hero video is Sam's reel from the class).
-  alumniLine: ["Sam", "Khổng Tú Quỳnh", "Trác Thúy Miêu", "Chế Nguyễn Quỳnh Châu", "Nhã Phương", "Sĩ Thanh", "Trương Quỳnh Anh"],
+  eyebrow: "Khối Sản xuất Nội dung AI · VTV Nam Bộ",
+  title: { before: "Học làm ", highlight: "Video AI, TVC AI, Phim AI", after: " cùng Đài Truyền hình Việt Nam" },
+  sub: "Ba khóa thực hành do VTV Nam Bộ tổ chức. Học tại studio với đạo diễn, biên tập viên hình ảnh và chuyên gia sản xuất AI. Mỗi khoá kết thúc bằng sản phẩm thật của chính bạn: bộ clip bán hàng, một TVC 15–30 giây hoặc một phim ngắn AI.",
+  badge: "Giảm 10% học phí cho cả 3 khoá khi đăng ký ngay hôm nay",
+  secondaryCta: "Xem 3 khoá học",
 } as const;
 
-/* S02 · Quick facts --------------------------------------------------- */
+/* S03 · Courses -------------------------------------------------------- */
 
-export const quickFacts = [
-  { label: "Thời lượng", value: "5 ngày · 8 buổi học và thực hành" },
-  { label: "Địa điểm", value: "Học trực tiếp tại toà nhà VTV Nam Bộ, TP.HCM" }, // ⚑
-  { label: "Đầu ra", value: "Giấy chứng nhận hoàn thành khoá học do VTV Nam Bộ cấp" },
-  { label: "Khai giảng", value: "Định kỳ. Lịch lớp gần nhất gửi khi đăng ký" },
-] as const;
+export type Course = {
+  id: string;
+  name: string;
+  level: string;
+  slogan: string;
+  fit: string;
+  prereq: string;
+  duration: string;
+  outcome: string;
+  cta: string;
+};
 
-/* S03 · Benefits ------------------------------------------------------ */
-
-export const benefitsTitle = "Học ở đài truyền hình, làm việc với nhãn hàng thật";
-
-export const benefits = [
-  {
-    index: "01",
-    title: "Học trong môi trường chuẩn đài truyền hình",
-    body: "Mọi buổi thực hành diễn ra trong studio của VTV Nam Bộ, với hệ thống ánh sáng, âm thanh, máy quay và ê-kíp kỹ thuật chuyên nghiệp. Bạn tập như đang lên sóng thật, không phải tập trước điện thoại ở nhà.",
-  },
-  {
-    index: "02",
-    title: "Người dạy là người đang làm nghề",
-    body: "Chuyên gia thuế và luật thương mại điện tử, giảng viên truyền hình, host livestream hàng đầu trực tiếp đứng lớp và hướng dẫn bạn ngay tại chỗ.",
-  },
-  {
-    index: "03",
-    title: "Hiểu luật trước khi cầm micro",
-    body: "Một buổi riêng về Luật Thương mại điện tử, quảng cáo, thuế khi bán hàng online và đạo đức nghề nghiệp. Bạn biết mình phải kiểm tra gì trước mỗi phiên live, nói gì được và không được nói gì.",
-  },
-  {
-    index: "04",
-    title: "Giấy chứng nhận do VTV Nam Bộ cấp",
-    body: "Học viên đạt yêu cầu được cấp Giấy chứng nhận hoàn thành khoá học do VTV Nam Bộ cấp.",
-  },
-  {
-    index: "05",
-    title: "Thực chiến cùng nhãn hàng sau khoá học",
-    // ⚑ "hệ sinh thái MCN thương mại điện tử của VTV Nam Bộ"
-    body: "Học viên đạt yêu cầu được ưu tiên tham gia vận hành các phiên livestream thực tế thuộc dự án của VTV Nam Bộ và đối tác, làm việc với các nhãn hàng lớn trong hệ sinh thái MCN thương mại điện tử của VTV Nam Bộ. Đồng thời được định danh trên ứng dụng KOC VIỆT để nhãn hàng tìm thấy và kết nối booking.",
-  },
-] as const;
-
-/* S04 · Alumni -------------------------------------------------------- */
-
-export const alumni = {
-  title: "Đã quen ống kính, họ vẫn chọn ngồi vào lớp học",
-  lead: "Tháng 9/2026, VTV Nam Bộ là nơi diễn ra Lớp bồi dưỡng nghiệp vụ Livestream. Trong lớp có những ca sĩ, MC, diễn viên đã nhiều năm đứng trước máy quay. Họ đến để học điều mà kinh nghiệm không tự dạy: livestream bán hàng thế nào cho đúng luật và bền nghề.",
-} as const;
-
-/* S05 · Why now — legal ------------------------------------------------ */
-
-export const legal = {
-  title: "Từ 01/7/2026, livestream bán hàng đã có luật chơi riêng",
-  timeline: [
-    { date: "12/2024", law: "NĐ 147/2024/NĐ-CP", note: "Chỉ tài khoản đã xác thực mới được đăng bài, livestream" },
-    {
-      date: "01/01/2026",
-      law: "Luật Quảng cáo sửa đổi (75/2025/QH15)",
-      note: "Người có ảnh hưởng phải xác minh nhãn hàng, chỉ giới thiệu sản phẩm đã dùng hoặc hiểu rõ, gắn nhãn quảng cáo",
-    },
-    { date: "15/5/2026", law: "NĐ 87/2026/NĐ-CP", note: "Có mức phạt riêng cho người có ảnh hưởng" },
-    {
-      date: "01/7/2026",
-      law: "Luật Thương mại điện tử (122/2025/QH15) và NĐ 248/2026/NĐ-CP",
-      note: "Người livestream bán hàng phải xác thực danh tính; nền tảng phải có quy chế livestream công khai",
-    },
-  ],
-  duties: [
-    "Xác thực danh tính với nền tảng",
-    "Nhận đủ giấy tờ điều kiện kinh doanh và giấy tờ chất lượng sản phẩm từ người bán. Thiếu thì từ chối hợp tác",
-    "Với nhóm hàng phải xác nhận nội dung quảng cáo: chỉ nói đúng nội dung đã được xác nhận",
-    "Không nói sai công dụng, xuất xứ, chất lượng, giá",
-    "Gắn nhãn quảng cáo; dừng phiên live khi phát hiện vi phạm",
-  ],
-  penalties: [
-    { amount: "40–80 triệu đồng", text: "khi quảng cáo mà không xác minh độ tin cậy của sản phẩm, nhãn hàng" },
-    { amount: "80–100 triệu đồng", text: "khi giới thiệu sản phẩm chưa dùng, chưa hiểu rõ" },
-    { amount: null, text: "Nền tảng buộc dừng phiên live vi phạm; hình ảnh, âm thanh phiên live được lưu tối thiểu 12 tháng" },
-  ],
-  basis:
-    "Căn cứ: Luật TMĐT 122/2025/QH15 (Điều 22, 23, 24); NĐ 248/2026/NĐ-CP; Luật Quảng cáo sửa đổi 75/2025/QH15; NĐ 87/2026/NĐ-CP; NĐ 147/2024/NĐ-CP. Nội dung mang tính tổng hợp, không thay thế tư vấn pháp lý.",
-  cta: "Học đúng luật ngay từ phiên live đầu tiên",
-} as const;
-
-/* S06 · After the course ---------------------------------------------- */
-
-export const pathway = {
-  title: "Học xong là bắt đầu làm việc",
-  steps: [
-    { title: "Hoàn thành khoá học", body: "Đạt yêu cầu đánh giá, nhận Giấy chứng nhận do VTV Nam Bộ cấp" },
-    { title: "Định danh trên KOC VIỆT", body: "Hoàn thiện hồ sơ chính danh để nhãn hàng tìm thấy bạn" },
-    { title: "Tham gia phiên live thực tế", body: "Vận hành các phiên livestream thuộc dự án của VTV Nam Bộ và đối tác: daily live, Megalive" }, // ⚑
-    { title: "Kết nối nhãn hàng", body: "Làm việc với các nhãn hàng trong hệ sinh thái MCN thương mại điện tử của VTV Nam Bộ, mở rộng cơ hội booking" },
-  ],
-} as const;
-
-/* S07 · Facilities ---------------------------------------------------- */
-
-export const facilities = {
-  title: "Phòng học là studio",
+export const courses: { title: string; note: string; items: Course[] } = {
+  title: "Ba khoá, ba cấp độ, một mục tiêu: làm ra sản phẩm dùng được ngay",
+  note: "Chưa chắc chọn khoá nào? Để lại thông tin, VTV Nam Bộ sẽ gợi ý lộ trình theo mục tiêu của bạn.",
   items: [
-    { title: "Studio livestream chuẩn đài", body: "Ánh sáng, máy quay, âm thanh chuyên nghiệp; mỗi học viên được thực hành trực tiếp" },
-    { title: "Hệ thống studio daily live", body: "20 studio cho phiên live hằng ngày của nhãn hàng" }, // ⚑
-    { title: "Mega studio", body: "5 không gian cho các phiên Megalive quy mô lớn" }, // ⚑
-    { title: "Khu kỹ thuật, điều khiển", body: "Học viên quan sát và thao tác quy trình phát sóng" },
+    {
+      id: "video-ai",
+      name: "Video AI",
+      level: "Nền tảng",
+      slogan: "Từ ý tưởng đến video hoàn chỉnh bằng AI",
+      fit: "Người mới, KOC/KOL, chủ shop, nhân sự marketing muốn tự làm video không cần quay dựng truyền thống",
+      prereq: "Biết dùng máy tính cơ bản. Không cần kinh nghiệm dựng phim",
+      duration: "5 buổi · 20 giờ",
+      outcome: "8–10 clip AI đóng gói thành portfolio",
+      cta: "Chọn khoá Video AI",
+    },
+    {
+      id: "tvc-ai",
+      name: "TVC AI",
+      level: "Nâng cao",
+      slogan: "Phim quảng cáo chuẩn thương hiệu bằng AI",
+      fit: "Nhân sự agency, marketing in-house, freelancer sản xuất quảng cáo",
+      prereq: "Đã học Video AI hoặc đã biết tạo ảnh/video AI cơ bản",
+      duration: "8 buổi · 32 giờ",
+      outcome: "01 TVC 15–30s chuẩn phát sóng/digital + key visual + bộ khung viết kịch bản TVC của riêng bạn",
+      cta: "Chọn khoá TVC AI",
+    },
+    {
+      id: "phim-ai",
+      name: "Phim AI chuyên sâu",
+      level: "Chuyên sâu",
+      slogan: "Làm chủ kỹ năng cao cấp trong làm phim bằng AI",
+      fit: "Nhà làm phim, biên kịch, đạo diễn, ê-kíp mini-drama, phim ngắn",
+      prereq: "Đã có nền tảng video AI",
+      duration: "8 buổi · 32 giờ",
+      outcome: "01 phim ngắn AI 3–5 phút (hoặc 1 tập mini-drama) đủ chuẩn dự thi, phát hành",
+      cta: "Chọn khoá Phim AI",
+    },
+  ],
+};
+
+/* S04 · Why VTV Nam Bộ ------------------------------------------------- */
+
+export const reasons = {
+  title: "Công cụ AI ai cũng dùng được. Biết kể chuyện bằng hình ảnh mới là nghề",
+  lead: "Công cụ AI thay đổi theo tháng. Cái giữ giá trị lâu là tư duy hình ảnh, kịch bản, nhịp dựng, màu và âm thanh, những thứ người làm truyền hình rèn mỗi ngày. Ở VTV Nam Bộ, bạn học AI từ chính những người giỏi nhất.",
+  items: [
+    {
+      title: "Đơn vị tổ chức là đài truyền hình quốc gia",
+      body: "VTV Nam Bộ là Trung tâm Truyền hình Việt Nam khu vực Nam Bộ, thuộc Đài Truyền hình Việt Nam. Chương trình được VTV Nam Bộ thẩm định trước khi tuyển sinh.", // ⚑
+    },
+    {
+      title: "Người dạy đang làm nghề",
+      body: "Đạo diễn, biên tập viên hình ảnh từ VTV; đạo diễn quảng cáo, colorist, VFX artist; chuyên gia sản xuất nội dung AI từ NetViet và Hoà Bình Film.",
+    },
+    {
+      title: "Học trong môi trường sản xuất thật",
+      body: "Lớp học đặt trong hệ sinh thái studio, phim trường của VTV Nam Bộ. Bạn làm việc theo quy trình ê-kíp như một dự án thật: nhận brief, duyệt ý tưởng, sản xuất, bảo vệ trước hội đồng.", // ⚑
+    },
+    {
+      title: "Học đúng luật ngay từ đầu",
+      body: "Bản quyền, quyền hình ảnh người thật, đạo đức khi nhân bản giọng nói, gắn nhãn nội dung AI. Học trước để sản phẩm của bạn đăng được, bán được, không bị gỡ.",
+    },
   ],
 } as const;
 
-/* S08 · Experts ------------------------------------------------------- */
+/* S05 · Benefits ------------------------------------------------------- */
+
+export const benefits = {
+  title: "Đăng ký hôm nay, bạn nhận được",
+  items: [
+    { title: "Ưu đãi 10% học phí", body: "Áp dụng cho cả 3 khoá khi đăng ký giữ chỗ trong hôm nay" },
+    {
+      title: "Sản phẩm thật vào portfolio",
+      body: "Mỗi buổi đều có bài thực hành; cuối khoá có đồ án hoàn chỉnh để gửi khách hàng, nhà tuyển dụng",
+    },
+    { title: "Được kèm sát", body: "Sĩ số giới hạn 15 học viên/lớp; có giảng viên nhận xét từng sản phẩm" }, // ⚑ sĩ số
+    {
+      title: "Bộ công cụ cá nhân",
+      body: "Biết chọn công cụ AI theo nhu cầu và chi phí; khoá TVC có thêm bộ khung viết kịch bản TVC tái sử dụng cho sản xuất hàng loạt",
+    },
+    { title: "Giấy chứng nhận hoàn thành khoá học", body: "Cấp cho học viên đạt yêu cầu. Chứng nhận do VTV Nam Bộ cấp" },
+    {
+      title: "Cơ hội làm dự án thật",
+      body: "Học viên có sản phẩm tốt được giới thiệu tham gia các dự án sản xuất video, TVC, mini-drama trong hệ sinh thái VTV Nam Bộ – V-HUB và đối tác",
+    },
+  ],
+} as const;
+
+/* S06 · Roadmap -------------------------------------------------------- */
+
+export const roadmap = {
+  title: "Bắt đầu từ đâu cũng có đường đi tiếp",
+  paths: [
+    { who: "Mới bắt đầu với AI", go: "Học Video AI trước", course: "video-ai" },
+    { who: "Đã làm video/marketing, biết AI cơ bản", go: "Vào thẳng TVC AI", course: "tvc-ai" },
+    { who: "Đã làm video AI, muốn làm phim", go: "Vào thẳng Phim AI", course: "phim-ai" },
+  ],
+} as const;
+
+/* S07 · Instructors ---------------------------------------------------- */
 
 export const experts = {
-  title: "Học từ người làm nghề ở bốn góc nhìn",
+  title: "Người dạy là người đang làm ra sản phẩm",
   groups: [
-    { group: "Pháp lý và thuế", who: "Chuyên gia thuế, chuyên gia thương mại điện tử", focus: "Luật TMĐT, quảng cáo, nghĩa vụ thuế khi bán hàng online" },
-    { group: "Truyền hình", who: "Đạo diễn, biên tập viên, MC từ VTV", focus: "Làm chủ ống kính, đài từ, tổ chức sản xuất một phiên live" },
-    { group: "Thực chiến", who: "Host livestream, KOL/KOC đang bán hàng", focus: "Kịch bản bán hàng, giữ nhịp phiên live, case-study thật" },
-    { group: "Nền tảng", who: "Đại diện, đối tác nền tảng", focus: "Chính sách và cách vận hành của từng nền tảng" }, // ⚑
+    { group: "Truyền hình", who: "Đạo diễn, biên tập viên hình ảnh từ VTV và ê-kíp sản xuất", courses: "Video AI" },
+    { group: "Quảng cáo", who: "Đạo diễn TVC, Creative Director", courses: "TVC AI" },
+    { group: "Điện ảnh", who: "Đạo diễn phim, biên kịch chuyên nghiệp", courses: "Phim AI" },
+    { group: "Hậu kỳ", who: "Colorist (DI), VFX/compositing artist, chuyên gia âm thanh điện ảnh", courses: "TVC AI, Phim AI" },
+    { group: "Sản xuất AI", who: "Chuyên gia AI production thực chiến từ NetViet, Hoà Bình Film", courses: "Cả 3 khoá" },
+    { group: "Khách mời", who: "Nhà sáng tạo đang kiếm tiền từ video AI; nhãn hàng, agency", courses: "Video AI, TVC AI" },
   ],
 } as const;
 
-/* S10 · Certificate --------------------------------------------------- */
+/* S09 · Certificate ---------------------------------------------------- */
 
 export const certificate = {
-  title: "Giấy chứng nhận do VTV Nam Bộ cấp",
-  body: "Học viên đạt yêu cầu được cấp Giấy chứng nhận hoàn thành Lớp Bồi dưỡng Nghiệp vụ Livestream, do VTV Nam Bộ cấp.",
+  title: "Hoàn thành đồ án, nhận Giấy chứng nhận",
+  body: "Học viên đạt yêu cầu được cấp Giấy chứng nhận hoàn thành khoá học do VTV Nam Bộ cấp.",
   conditions: [
-    "Tham gia tối thiểu 80% thời lượng khoá học",
-    "Hoàn thành bài thực hành",
-    "Đạt yêu cầu đánh giá cuối khoá",
-    "Tuân thủ quy chế lớp học",
+    "Tham dự tối thiểu 80% thời lượng",
+    "Nộp đủ bài thực hành từng buổi",
+    "Hoàn thành đồ án và bài kiểm tra cuối khoá đạt yêu cầu",
+    "Tuân thủ quy chế lớp học và chuẩn mực đạo đức nghề nghiệp",
   ],
-  retake: "Học viên chưa đạt được kiểm tra lại tối đa 02 lần.", // ⚑
+  grading: "Đánh giá theo 2 mức: Đạt / Không đạt. Được kiểm tra lại tối đa 02 lần.",
 } as const;
 
-/* S11 · Audience ------------------------------------------------------ */
-
-export const audience = {
-  title: "Dành cho người muốn livestream nghiêm túc",
-  rows: [
-    { who: "KOC, KOL, nhà sáng tạo nội dung", gets: "Phiên live chuyên nghiệp hơn, đúng luật, được nhãn hàng tin tưởng" },
-    { who: "Chủ shop, hộ kinh doanh", gets: "Tự đứng live bán sản phẩm của mình có quy trình" },
-    { who: "Nhân sự marketing, bán hàng của doanh nghiệp", gets: "Đủ năng lực vận hành kênh livestream cho doanh nghiệp" },
-    { who: "Người mới muốn theo nghề host livestream", gets: "Nền tảng nghề và cơ hội thực chiến sau khoá học" },
-  ],
-  note: "Không yêu cầu kinh nghiệm livestream trước. Học viên từ 15 tuổi trở lên.", // ⚑ age
-} as const;
-
-/* S12 · Intake & tuition ---------------------------------------------- */
-
-export const pricing = {
-  title: "Lớp tiếp theo đang nhận đăng ký",
-  items: [
-    { label: "Khai giảng", value: "Định kỳ 02 lớp/tháng", note: "Lịch lớp gần nhất gửi ngay khi bạn đăng ký" },
-    { label: "Học phí", value: "7.000.000 đồng", note: "/học viên" },
-    { label: "Ưu đãi", value: "Nhóm & doanh nghiệp", note: "Ưu đãi khi đăng ký nhóm hoặc doanh nghiệp đào tạo đội ngũ" }, // ⚑
-  ],
-} as const;
-
-/* S13 · FAQ ----------------------------------------------------------- */
+/* S12 · FAQ ------------------------------------------------------------ */
+/* Brief Q4 (máy tính, công cụ AI) and Q5 (quyền sản phẩm) are still placeholders ⚑ — not shown yet. */
 
 export const faqs = [
   {
-    q: "Tôi chưa từng livestream, có học được không?",
-    a: "Được. Khoá học bắt đầu từ nền tảng và có thực hành từng bước tại studio. Không yêu cầu kinh nghiệm trước.",
+    q: "Học phí bao nhiêu?",
+    a: "Học phí khác nhau theo thời lượng từng khoá. Tư vấn viên gửi học phí chính xác kèm mức giảm 10% ngay khi bạn đăng ký.",
   },
   {
-    q: "Có phải có chứng chỉ mới được livestream bán hàng không?",
-    a: "Hiện pháp luật chưa yêu cầu. Tuy nhiên từ 01/7/2026, người livestream bán hàng có nhiều nghĩa vụ cụ thể: xác thực danh tính, kiểm tra giấy tờ sản phẩm, không nói sai công dụng, gắn nhãn quảng cáo. Khoá học giúp bạn thực hiện đúng các nghĩa vụ này.",
+    q: "Tôi chưa từng dùng AI, học được không?",
+    a: "Được, với khoá Video AI. Chỉ cần biết dùng máy tính cơ bản. TVC AI và Phim AI cần nền tảng video AI, bạn có thể học Video AI trước.",
   },
   {
-    q: "Giấy chứng nhận do ai cấp, có giá trị thế nào?",
-    a: "VTV Nam Bộ cấp cho học viên đạt yêu cầu, xác nhận bạn đã hoàn thành chương trình bồi dưỡng nghiệp vụ livestream. Đây không phải văn bằng, chứng chỉ thuộc hệ thống giáo dục quốc dân.",
+    q: "Học trực tiếp hay online?",
+    a: "Kết hợp học trực tiếp tại studio và trực tuyến. Lịch cụ thể được gửi khi đăng ký.", // ⚑
   },
   {
-    q: "Học ở đâu, học trực tiếp hay online?",
-    a: "Học trực tiếp tại toà nhà VTV Nam Bộ, 232/14 Võ Thị Sáu, phường Xuân Hòa, TP.HCM.", // ⚑
+    q: "Giấy chứng nhận do ai cấp?",
+    a: "VTV Nam Bộ cấp Giấy chứng nhận hoàn thành khoá học cho học viên đạt yêu cầu.",
   },
   {
-    q: "Sau khoá học tôi có chắc chắn được tham gia phiên live hay được booking không?",
-    a: "Học viên đạt yêu cầu được ưu tiên tham gia các phiên livestream thực tế của dự án VTV Nam Bộ và đối tác. Việc được chọn và được booking phụ thuộc kết quả của bạn và nhu cầu nhãn hàng. Chương trình không cam kết việc làm hay thu nhập.",
+    q: "Học xong có được nhận việc, nhận dự án không?",
+    a: "Học viên có sản phẩm tốt được giới thiệu tham gia các dự án sản xuất trong hệ sinh thái VTV Nam Bộ – V-HUB và đối tác. Chương trình không cam kết việc làm hay thu nhập.",
   },
   {
-    q: "Khoá này có phải lớp mà các nghệ sĩ đã học không?",
-    a: "Không. Lớp các nghệ sĩ tham gia (tháng 9/2026) đã tổ chức và học viên đều đã nhận chứng nhận tốt nghiệp.",
+    q: "Nghỉ một buổi thì sao?",
+    a: "Cần tham dự tối thiểu 80% thời lượng để đủ điều kiện nhận Giấy chứng nhận. Liên hệ ban tổ chức để được sắp xếp học bù.", // ⚑
   },
   {
-    q: "Tôi nghỉ một buổi thì sao?",
-    a: "Bạn cần tham gia tối thiểu 80% thời lượng để đủ điều kiện nhận Giấy chứng nhận. Liên hệ ban tổ chức để được sắp xếp học bù.", // ⚑
-  },
-  {
-    q: "Doanh nghiệp muốn đào tạo đội ngũ livestream riêng?",
-    a: "Có lớp riêng cho doanh nghiệp, nội dung điều chỉnh theo ngành hàng. Để lại thông tin, chọn \"Doanh nghiệp\" trong form.", // ⚑
-  },
-  {
-    q: "Học phí bao nhiêu, thanh toán thế nào?",
-    a: "Học phí 7.000.000 đồng/học viên. Thanh toán bằng hình thức chuyển khoản.", // ⚑
+    q: "Doanh nghiệp đăng ký cho đội ngũ được không?",
+    a: "Được. Chọn \"Doanh nghiệp\" trong form, tư vấn viên sẽ gửi phương án lớp riêng.", // ⚑
   },
 ] as const;
 
-/* S14 · Registration -------------------------------------------------- */
+/* S13 · Registration --------------------------------------------------- */
 
 export const register = {
-  title: "Giữ chỗ cho lớp gần nhất",
-  sub: "Để lại thông tin, đội ngũ tư vấn liên hệ trong 2 giờ để gửi lịch học, học phí và hướng dẫn hoàn tất đăng ký.",
+  title: "Giữ ưu đãi 10% cho khoá của bạn",
+  sub: "Điền 1 phút. Tư vấn viên liên hệ ngay để gửi học phí, lịch khai giảng và mã ưu đãi.",
+  button: "Giữ ưu đãi 10%",
+  privacy: "Thông tin của bạn chỉ dùng để tư vấn khoá học.",
 } as const;

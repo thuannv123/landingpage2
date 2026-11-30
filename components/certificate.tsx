@@ -15,15 +15,17 @@ export function Certificate() {
                 <Award aria-hidden className="size-8 text-accent-gold" />
               </span>
               <p className="relative mt-6 text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-white/60">
-                Giấy chứng nhận hoàn thành
+                Giấy chứng nhận hoàn thành khoá học
               </p>
-              <p className="relative mt-1 text-xl font-bold">Lớp Bồi dưỡng Nghiệp vụ Livestream</p>
+              <p className="relative mt-1 text-xl font-bold">Video AI · TVC AI · Phim AI</p>
               <p className="relative mt-2 text-[0.9375rem] text-accent-gold">Do VTV Nam Bộ cấp</p>
             </div>
           </div>
 
           <div data-reveal>
-            <h3 className="text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-muted">Điều kiện cấp</h3>
+            <h3 className="text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-muted">
+              Điều kiện (áp dụng cho cả 3 khoá)
+            </h3>
             <ol className="mt-4 grid gap-3 sm:grid-cols-2">
               {certificate.conditions.map((c, i) => (
                 <li key={c} className="flex gap-4 rounded-card border border-line bg-white p-5">
@@ -36,7 +38,7 @@ export function Certificate() {
             </ol>
             <div className="mt-6 flex gap-4 rounded-card bg-surface-alt p-5">
               <RotateCcw aria-hidden className="mt-0.5 size-5 shrink-0 text-accent-green" />
-              <p className="text-[0.9375rem] text-muted">{certificate.retake}</p>
+              <p className="text-[0.9375rem] text-muted">{certificate.grading}</p>
             </div>
           </div>
         </div>

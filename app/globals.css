@@ -34,7 +34,9 @@
   --color-border: #e3e7ee;
   --color-border-strong: #cdd4e0;
 
-  --header-h: 84px;
+  --header-h: 72px; /* logo + nav row */
+  --bar-h: 40px; /* offer bar above the header */
+  --top-h: calc(var(--header-h) + var(--bar-h));
   --ease-brand: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -71,7 +73,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-h) + 16px);
+  scroll-padding-top: calc(var(--top-h) + 16px);
   -webkit-text-size-adjust: 100%;
 }
 

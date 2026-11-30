@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { OrganizerLogos } from "./organizer-logos";
-import { CTA_LABEL, REGISTER_ANCHOR, navLinks } from "@/lib/content";
+import { CTA_LABEL, REGISTER_ANCHOR, navLinks, offer, site } from "@/lib/content";
+import { Countdown } from "./countdown";
 import { ButtonLink, cn } from "./ui";
 
 export function SiteHeader() {
@@ -42,6 +43,19 @@ export function SiteHeader() {
       >
         Bỏ qua điều hướng
       </a>
+      {/* S02 · Offer bar — stays on top while scrolling */}
+      <a
+        href={REGISTER_ANCHOR}
+        className="flex h-[var(--bar-h)] items-center justify-center gap-2 bg-primary-strong px-4 text-[0.8125rem] font-semibold text-white transition-colors hover:bg-primary-deep sm:gap-3 sm:text-[0.875rem]"
+      >
+        <span className="truncate">{offer.bar}</span>
+        <span aria-hidden className="text-white/50">·</span>
+        <span className="shrink-0">
+          Còn <Countdown className="text-accent-gold" />
+        </span>
+        <span className="hidden shrink-0 underline underline-offset-2 sm:inline">Giữ ưu đãi →</span>
+      </a>
+
       <div className="mx-auto flex h-[var(--header-h)] max-w-[1200px] items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
         <a href="#top" className="flex shrink-0 items-center gap-3" aria-label="VTV Nam Bộ — về đầu trang">
           <OrganizerLogos priority className={cn("transition-shadow", solid && "px-0")} />
@@ -51,9 +65,9 @@ export function SiteHeader() {
               solid ? "border-line text-ink" : "border-white/30 text-white",
             )}
           >
-            Lớp Bồi dưỡng
+            {site.headerLabel[0]}
             <br />
-            Nghiệp vụ Livestream
+            {site.headerLabel[1]}
           </span>
         </a>
 
@@ -78,7 +92,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <div className="hidden sm:block">
             <ButtonLink href={REGISTER_ANCHOR} className="min-h-11 whitespace-nowrap px-5">
-              Đăng ký tham gia
+              {CTA_LABEL}
             </ButtonLink>
           </div>
           <button
@@ -100,7 +114,7 @@ export function SiteHeader() {
       <div
         id="mobile-nav"
         hidden={!open}
-        className="h-[calc(100dvh-var(--header-h))] overflow-y-auto border-t border-line bg-white lg:hidden"
+        className="h-[calc(100dvh-var(--top-h))] overflow-y-auto border-t border-line bg-white lg:hidden"
       >
         <nav aria-label="Điều hướng di động" className="px-4 pb-10 pt-4 sm:px-6">
           <ul className="divide-y divide-line">
