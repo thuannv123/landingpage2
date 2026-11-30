@@ -239,12 +239,12 @@ export const showcase: {
 } = {
   title: "Xem trước những gì bạn sẽ làm được",
   items: [
-    { id: "UeRUOYObVyg", title: "Video AI NOVERA", group: "clip", by: "instructor" },
-    { id: "O-9da0t0dt4", title: "TVC AI HEINEKEN", group: "tvc", by: "instructor" },
-    { id: "8lLY6duDcI8", title: "TVC AI Coca-Cola", group: "tvc", by: "instructor" },
-    { id: "KYQOVrtDyNU", title: "TVC AI Comfort", group: "tvc", by: "instructor" },
-    { id: "fMFuWRbAHr8", title: "TVC AI Alpha Express Logistics", group: "tvc", by: "instructor" },
-    { id: "T8N_qNtwZlg", title: "TVC AI Dự án BĐS LARISTA", group: "tvc", by: "instructor" },
+    { id: "UeRUOYObVyg", title: "Video AI NOVERA", group: "clip", by: "student" },
+    { id: "O-9da0t0dt4", title: "TVC AI HEINEKEN", group: "tvc", by: "student" },
+    { id: "8lLY6duDcI8", title: "TVC AI Coca-Cola", group: "tvc", by: "student" },
+    { id: "KYQOVrtDyNU", title: "TVC AI Comfort", group: "tvc", by: "student" },
+    { id: "fMFuWRbAHr8", title: "TVC AI Alpha Express Logistics", group: "tvc", by: "student" },
+    { id: "T8N_qNtwZlg", title: "TVC AI Dự án BĐS LARISTA", group: "tvc", by: "student" },
   ],
 };
 
