@@ -32,10 +32,11 @@ export const contact = {
 } as const;
 
 /** Google Form — opened in a new tab from the registration section. */
-const FORM_ID = "1FAIpQLSevy1dkmk0VnrqF7s8mSRHvFAFY_2XFLmtOdCYnUzyxHAOE8Q"; // supplied by client 2026-11-30
+const FORM_ID = "1FAIpQLSdhQQ4JPQg6qngXfvWFmhxoSVquNdLbawi0ZvW2SHXEk3UoSg"; // new registration form
 export const REGISTRATION_FORM_URL = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform`;
 export const REGISTRATION_EMBED_URL = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform?embedded=true`;
 export const REGISTER_ANCHOR = "#dang-ky";
+
 /**
  * Client preference (2026-11-30): show a button that opens the Google Form in a new tab, like Landing-Page.
  * Set to true to embed the form on the page instead.
